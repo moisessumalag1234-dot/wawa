@@ -1,0 +1,63 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  }
+
+/* Body */
+body {
+background-color: #fefefe; /* very light gray */
+color: #333;
+line-height: 1.6;
+}
+
+/* Header */
+header {
+background-color: #d9f0f0; /* soft cyan */
+padding: 20px 0;
+text-align: center;
+}
+
+header h1 {
+color: #006666; /* teal */
+font-size: 2rem;
+}
+
+/* Main Section */
+main {
+max-width: 900px;
+margin: 20px auto;
+padding: 20px;
+background-color: #ffffff; /* white */
+border-radius: 8px;
+}
+
+/* Section Headings */
+main h1 {
+color: #004d4d; /* darker teal */
+margin-bottom: 10px;
+}
+
+/* Paragraphs */
+main p {
+color: #555;
+font-size: 1rem;
+margin-bottom: 15px;
+}
+
+/* Images */
+img {
+max-width: 100%;
+height: auto;
+border-radius: 8px;
+margin: 15px 0;
+display: block;
+}
+
+/* Map area cursor */
+area {
+cursor: pointer;
+}
